@@ -40,20 +40,21 @@
   <img class="banner" src="banner.jpg" alt="فضای کاری فرانت‌اند و مارکتینگ">
 
   <div class="sec-head" id="about"><div class="sec-label">درباره من</div><h2 class="sec-title">من کی‌ام؟ ✨</h2><p class="sec-sub">سه تا دنیای متفاوت که توی یه نفر جمع شدن</p></div>
-  <section class="grid">
+  <section class="grid reveal">
     <article class="card"><div class="ico">🎨</div><h3>فرانت‌اند، عشق من</h3><p>طراحی و ساختن رابط کاربری با HTML، CSS و JavaScript و توسعه سایت با وردپرس و المنتور. ساعت‌ها روی جزئیات یه دکمه یا فاصله بین دو خط فکر می‌کنم، چون همین جزئیات کوچیکن که یه تجربه خوب می‌سازن.</p></article>
     <article class="card"><div class="ico">🚀</div><h3>پرفورمنس مارکتینگ</h3><p>دوست دارم بدونم آدم‌ها چطور تصمیم می‌گیرن، چی باعث می‌شه روی یه صفحه بمونن و چی قانعشون می‌کنه اعتماد کنن. مسیر جذب مشتری رو از اول تا آخر هدفمند طراحی می‌کنم.</p></article>
     <article class="card"><div class="ico">🎓</div><h3>دانشجوی علم و صنعت</h3><p>دانشجوی مهندسی مواد و متالورژی در دانشگاه علم و صنعت ایرانم؛ ترکیب نگاه مهندسی با خلاقیت دیجیتال، شیوه کاری منه: دقیق، تحلیلی و نتیجه‌محور.</p></article>
   </section>
 
   <div class="sec-head"><div class="sec-label">مهارت‌ها</div><h2 class="sec-title">ابزارها و تخصص‌ها</h2></div>
-  <section class="skills">
+  <section class="skills reveal">
     <div class="skill-group"><h3>🎨 توسعه و طراحی وب</h3><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">WordPress</span><span class="tag">Elementor</span><span class="tag">Python</span></div></div>
     <div class="skill-group"><h3>🚀 مارکتینگ</h3><div class="tags"><span class="tag">Performance Marketing</span><span class="tag">Digital Marketing</span><span class="tag">Social Media</span><span class="tag">SEO</span><span class="tag">Copywriting</span></div></div>
   </section>
 
-  <div class="sec-head"><div class="sec-label">نوشته‌ها</div><h2 class="sec-title">آخرین نوشته‌ها 💭</h2><p class="sec-sub">دل‌نوشته و مقاله؛ از فرانت‌اند تا زندگی</p></div>
-  <section class="grid">
+  
+  <div class="sec-head reveal"><div class="sec-label">نوشته‌ها</div><h2 class="sec-title">آخرین نوشته‌ها 💭</h2><p class="sec-sub">دل‌نوشته و مقاله؛ از فرانت‌اند تا زندگی</p></div>
+  <section class="grid reveal">
     <a class="post" href="gemini-18.html">
       <div class="meta">📝 مقاله · دی ۱۴۰۵</div>
       <h3>اکانت جمنای ۱۸ ماهه از کجا آمده؟</h3>
@@ -85,5 +86,9 @@
   <p>📧 <a href="mailto:amirali.102985@gmail.com">amirali.102985@gmail.com</a> · ✈️ <a href="https://t.me/Linuxy_sh">@Linuxy_sh</a> · 🐙 <a href="https://github.com/amirali-abbaspour">GitHub</a> · 🐦 <a href="https://x.com/amirali2985">@amirali2985</a></p>
   <p style="margin-top:10px">ساخته‌شده با عشق ❤️</p>
 </footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
 </body>
 </html>
